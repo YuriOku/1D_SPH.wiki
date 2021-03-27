@@ -24,3 +24,8 @@ There are some options for the following components:
 * 体積要素
 * 時間積分法
 * 時間依存人工粘性
+
+
+***
+
+Mathematical expressions in this wiki are visualized by [tex image link generator](https://tex-image-link-generator.herokuapp.com)
