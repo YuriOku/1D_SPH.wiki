@@ -5,4 +5,5 @@
 [Kernel function](https://github.com/YuriOku/1D_SPH/wiki/kernel-function)
 
 ### 日本語
-[定式化](https://github.com/YuriOku/1D_SPH/wiki/定式化)
+[定式化](https://github.com/YuriOku/1D_SPH/wiki/定式化)<br>
+[カーネル関数](https://github.com/YuriOku/1D_SPH/wiki/カーネル関数)
