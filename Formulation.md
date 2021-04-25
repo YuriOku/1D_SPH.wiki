@@ -11,12 +11,20 @@ The equation of motion and energy equation is
 \frac{dv}{dt} &= -\frac{\nabla P}{\rho}\\
 \frac{du}{dt} &= -\frac{P}{\rho}\nabla \cdot v
 \end{align*}
-](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%5Cfrac%7Bdv%7D%7Bdt%7D+%26%3D+-%5Cfrac%7B%5Cnabla+P%7D%7B%5Crho%7D%5C%5C%0A%5Cfrac%7Bdu%7D%7Bdt%7D+%26%3D+-%5Cfrac%7BP%7D%7B%5Crho%7D%5Cnabla+%5Ccdot+v%0A%5Cend%7Balign%2A%7D%0A). 
+](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%5Cfrac%7Bdv%7D%7Bdt%7D+%26%3D+-%5Cfrac%7B%5Cnabla+P%7D%7B%5Crho%7D%5C%5C%0A%5Cfrac%7Bdu%7D%7Bdt%7D+%26%3D+-%5Cfrac%7BP%7D%7B%5Crho%7D%5Cnabla+%5Ccdot+v%0A%5Cend%7Balign%2A%7D%0A)
 
+,where
+![v](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+v)
+is velocity,
+![P](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+P)
+is pressure, 
+![\rho](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Crho)
+is density and
+![u](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+u)
+is internal energy per unit mass. 
 The spatial derivative is calculated using the kernel approximation.
 Under the kernel approximation, the physical quantity
-![f
-](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+f%0A)
+![f](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+f)
 is expressed as
 
 ![f(x) = \int f(x') W(|x - x'|, h) dx'
@@ -24,7 +32,7 @@ is expressed as
 
 where 
 ![W](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+W)
- is the [kernel function](https://github.com/YuriOku/1D_SPH/wiki/カーネル関数) for the particle spread.
+ is the [kernel function](https://github.com/YuriOku/1D_SPH/wiki/kernel-function) for the particle spread.
 When this is discretized using the volume element 
 ![dV](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+dV)
  of each SPH particle, it becomes
