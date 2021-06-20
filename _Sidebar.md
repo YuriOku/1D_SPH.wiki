@@ -3,6 +3,7 @@
 ### English
 [Formulation](https://github.com/YuriOku/1D_SPH/wiki/formulation) <br>
 [Kernel function](https://github.com/YuriOku/1D_SPH/wiki/kernel-function) <br>
+[Kernel interpolation](https://github.com/YuriOku/1D_SPH/wiki/kernel-interpolation) <br>
 [Volume element](https://github.com/YuriOku/1D_SPH/wiki/volume-element)
 
 ### 日本語
