@@ -4,7 +4,7 @@ These methods are derived and explained in detail in Rosswog (2009). Please refe
 
 ## Vanilla ice
 The standard method to obtain the time evolution equation for SPH particles is to discretize the system of fluid equations expressed in Lagrange form by a kernel approximation.
-In the SPH method, the motion of the SPH particle represents the fluid flow, so the conservation of mass is automatically satisfied and the continuity equation is not needed.
+In the SPH method, the motion of the SPH particle represents the fluid flow, so the conservation of mass is automatically satisfied, and the continuity equation is not needed.
 The equation of motion and energy equation is 
 
 ![\begin{align*}
@@ -65,7 +65,7 @@ Before applying eq. (3) to the right-hand side of the equation of motion, we use
 \frac{\nabla P}{\rho} = \frac{P}{\rho^\lambda}\nabla\left( \frac{1}{\rho^{1-\lambda}} \right) + \frac{1}{\rho^{2 - \lambda}}\nabla \left(\frac{P}{\rho^{\lambda - 1}} \right)
 \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%5Cfrac%7B%5Cnabla+P%7D%7B%5Crho%7D+%3D+%5Cfrac%7BP%7D%7B%5Crho%5E%5Clambda%7D%5Cnabla%5Cleft%28+%5Cfrac%7B1%7D%7B%5Crho%5E%7B1-%5Clambda%7D%7D+%5Cright%29+%2B+%5Cfrac%7B1%7D%7B%5Crho%5E%7B2+-+%5Clambda%7D%7D%5Cnabla+%5Cleft%28%5Cfrac%7BP%7D%7B%5Crho%5E%7B%5Clambda+-+1%7D%7D+%5Cright%29%0A%5Cend%7Balign%2A%7D)
 
-(Monaghan 1992) so that the equation is antisymmetric with respect to the exchange of i, j where 
+(Monaghan 1992) so that the equation is antisymmetric for the exchange of i, j where 
 ![\lambda](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Clambda)
  is a constant.
 Traditionally, the form for the 
@@ -131,14 +131,14 @@ into eq. (8). Then the derivative of the density becomes
 +\frac{\partial W(r_{jk}, h_j)}{\partial h_j} \frac{\partial h_j}{\partial \rho_k}\frac{\partial \rho_k}{\partial \vec{r}_i} \right) = f_j \sum_k m_k \nabla_i W(r_{jk}, h_j)
 \cdot\cdot\cdot\cdot\cdot(10)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cfrac%7B%5Cpartial+%5Crho_j%7D%7B%5Cpartial+%5Cvec%7Br%7D_i%7D+%3D+%5Csum_k+m_k+%5Cleft%28%5Cnabla_i+W%28r_%7Bjk%7D%2C+h_j%29%0A%2B%5Cfrac%7B%5Cpartial+W%28r_%7Bjk%7D%2C+h_j%29%7D%7B%5Cpartial+h_j%7D+%5Cfrac%7B%5Cpartial+h_j%7D%7B%5Cpartial+%5Crho_k%7D%5Cfrac%7B%5Cpartial+%5Crho_k%7D%7B%5Cpartial+%5Cvec%7Br%7D_i%7D+%5Cright%29+%3D+f_j+%5Csum_k+m_k+%5Cnabla_i+W%28r_%7Bjk%7D%2C+h_j%29%0A%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot%2810%29)
 
-,where 
+, where 
 
 
 ![f_i = \left(1 - \frac{\partial h_i}{\partial \rho_i} \sum_j m_j \frac{\partial}{\partial h_i} W(r_{ij}, h_i) \right)^{-1}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+f_i+%3D+%5Cleft%281+-+%5Cfrac%7B%5Cpartial+h_i%7D%7B%5Cpartial+%5Crho_i%7D+%5Csum_j+m_j+%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial+h_i%7D+W%28r_%7Bij%7D%2C+h_i%29+%5Cright%29%5E%7B-1%7D)
 
  is a term to take into account changes in the smoothing length 
 ![h](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+h)
-, called the "grad-h-term".
+Called the "grad-h-term".
 The equation of motion 
 
 ![\frac{d \vec{v}_i}{dt} = - \sum_j m_j \left(
@@ -153,7 +153,7 @@ The time derivative of the energy is
 ![\frac{du_i}{dt} = \frac{P_i}{\rho_i^2}\frac{d \rho_i}{dt}
 = f_i \frac{P_i}{\rho_i^2} \sum_j m_j \vec{v_{ij}} \cdot \nabla_i W(r_{ij}, h_i)](https://render.githubusercontent.com/render/math?math=%5CLarge+%5Cdisplaystyle+%5Cfrac%7Bdu_i%7D%7Bdt%7D+%3D+%5Cfrac%7BP_i%7D%7B%5Crho_i%5E2%7D%5Cfrac%7Bd+%5Crho_i%7D%7Bdt%7D%0A%3D+f_i+%5Cfrac%7BP_i%7D%7B%5Crho_i%5E2%7D+%5Csum_j+m_j+%5Cvec%7Bv_%7Bij%7D%7D+%5Ccdot+%5Cnabla_i+W%28r_%7Bij%7D%2C+h_i%29)
 
-, from the first law of thermodynamics.
+From the first law of thermodynamics.
 
 For the case with a general volume element, we substitute 
 
