@@ -1,6 +1,5 @@
 In this section, we will discuss two methods of calculating the spatial derivative of the kernel function 
-![\nabla_i W](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cnabla_i+W)
-that appears in the time evolution equation of SPH
+![\nabla_i W](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cnabla_i+W).
 
 ## Standard gradient
 One method is to simply compute the derivative
