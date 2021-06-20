@@ -2,7 +2,7 @@ In this section, we will discuss two methods of calculating the spatial derivati
 ![\nabla_i W](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cnabla_i+W).
 
 ## Standard gradient
-One method is to simply compute the derivative
+One method is to compute the derivative
 
 ![\nabla_i W\left(r_{ij}, h \right) 
 = \frac{\partial r_{ij}}{\partial \mathbf{r}_i}  
@@ -17,7 +17,7 @@ One method is to simply compute the derivative
 
 ## Integral Approach
 The Integral Approach (IA), proposed by García-Senz et al. (2012), can handle Rayleigh-Taylor instability and Kelvin-Helmholtz instability with better accuracy than the conventional SPH method.
-First, we have the integral 
+First, we have the integral
 
 ![I(\mathbf{r}) = \int \left(f(\mathbf{r}^') - f(\mathbf{r}) \right) \left(\mathbf{r}^' - \mathbf{r} \right) W\left(\left|\mathbf{r}^' - \mathbf{r} \right|, h \right) d{r^'}^d \cdot\cdot\cdot\cdot\cdot (1)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+I%28%5Cmathbf%7Br%7D%29+%3D+%5Cint+%5Cleft%28f%28%5Cmathbf%7Br%7D%5E%27%29+-+f%28%5Cmathbf%7Br%7D%29+%5Cright%29+%5Cleft%28%5Cmathbf%7Br%7D%5E%27+-+%5Cmathbf%7Br%7D+%5Cright%29+W%5Cleft%28%5Cleft%7C%5Cmathbf%7Br%7D%5E%27+-+%5Cmathbf%7Br%7D+%5Cright%7C%2C+h+%5Cright%29+d%7Br%5E%27%7D%5Ed+%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%281%29)
 
@@ -72,9 +72,9 @@ and substituting equation (1) for
 \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%5Cfrac%7B%5Cpartial+%5Crho_i%7D%7B%5Cpartial+r%7D+%0A%26%3D+%5Cfrac%7B%5Csum_j+dV_j+%5Cleft%28%5Crho_j+-+%5Crho_i+%5Cright%29+%5Cleft%28r_j+-+r_i+%5Cright%29+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%5C%5C%0A%26%3D+%5Cfrac%7B%5Csum_j++dV_j+a+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%5C%5C%0A%26%3D+a%0A%5Cend%7Balign%2A%7D)
 
 . This method is equivalent to the linear-exact gradient (Price 2004; Rosswog 2015).
-However, this method does not conserve momentum because the equation of motion is not antisymmetric with respect to the exchange of 
+However, this method does not conserve momentum because the equation of motion is not antisymmetric for the exchange of 
 ![i,\,j](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+i%2C%5C%2Cj)
-. In order to be antisymmetric, the equation of motion must be of the form
+. To be antisymmetric, the equation of motion must be of the form
 
 ![\begin{align*}
 &\frac{\partial f_i}{\partial r} = \sum_j f_j G_{ij}\\
