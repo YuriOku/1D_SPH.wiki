@@ -30,14 +30,14 @@ The length corresponding to the radius of the SPH particle (the distance at whic
 .
 However, the SPH simulation code GADGET (Springel et al. 2001; Springel 2005; Springel et al. 2020), which is commonly used in the field of astrophysics, uses 
 ![H = h](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+H+%3D+h)
-, and 1D_SPH also uses this definition.
+. 1D_SPH also uses this definition.
 Usually, in 3D simulations, the smoothing length is determined so that the number of particles contained within the kernel support radius is a constant value 
 ![N_H](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+N_H).
-In the 1D code, 1D_SPH, the smoothing length, which is 
+In the 1D code, 1D_SPH, the smoothing length is 
 
 ![h = \eta \left(\frac{m}{\rho}\right)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+h+%3D+%5Ceta+%5Cleft%28%5Cfrac%7Bm%7D%7B%5Crho%7D%5Cright%29)
 
-, is obtained by an iterative method. Here, eta is a parameter and the standard value is 
+. This is obtained by an iterative method. Here, eta is a parameter, and the standard value is 
 ![\eta = 2.4](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Ceta+%3D+2.4)
 .
 
