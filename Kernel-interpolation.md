@@ -38,7 +38,7 @@ We ignore the higher-order terms, substitute Eq. (2) into Eq. (1), and consider 
 .
 
 ### 1D
-In one dimension, equation (1) is
+In one dimension, equation (1) becomes
 
 ![I(r) = \frac{\partial f(r)}{\partial r} \int  \left(r^' - r \right)^2 W\left(\left|r^' - r \right|, h \right) dr^'
 \cdot\cdot\cdot\cdot\cdot (3)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+I%28r%29+%3D+%5Cfrac%7B%5Cpartial+f%28r%29%7D%7B%5Cpartial+r%7D+%5Cint++%5Cleft%28r%5E%27+-+r+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr%5E%27+-+r+%5Cright%7C%2C+h+%5Cright%29+dr%5E%27%0A%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%283%29)
@@ -58,8 +58,7 @@ and substituting equation (1) for
 \frac{\sum_j dV_j \left(f(r_j) - f(r_i) \right) \left(r_j - r_i \right) W\left(\left|r_j - r_i \right|, h \right)}{\sum_j  dV_j \left(r_j - r_i \right)^2 W\left(\left|r_j - r_i \right|, h \right)}
 \cdot\cdot\cdot\cdot\cdot (5)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cfrac%7B%5Cpartial+f%28r_i%29%7D%7B%5Cpartial+r%7D+%3D+%0A%5Cfrac%7B%5Csum_j+dV_j+%5Cleft%28f%28r_j%29+-+f%28r_i%29+%5Cright%29+%5Cleft%28r_j+-+r_i+%5Cright%29+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%0A%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%285%29)
 
-is obtained. This derivative is correct when the field is linear. For example, the derivative of
-The derivative of the density field 
+. This derivative is correct when the field is linear. For example, the derivative of the density field 
 
 ![\rho_j = \rho_i + a(r_j - r_i)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Crho_j+%3D+%5Crho_i+%2B+a%28r_j+-+r_i%29)
 
@@ -72,17 +71,17 @@ The derivative of the density field
 &= a
 \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%5Cfrac%7B%5Cpartial+%5Crho_i%7D%7B%5Cpartial+r%7D+%0A%26%3D+%5Cfrac%7B%5Csum_j+dV_j+%5Cleft%28%5Crho_j+-+%5Crho_i+%5Cright%29+%5Cleft%28r_j+-+r_i+%5Cright%29+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%5C%5C%0A%26%3D+%5Cfrac%7B%5Csum_j++dV_j+a+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%5Cleft%28r_j+-+r_i+%5Cright%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%5C%5C%0A%26%3D+a%0A%5Cend%7Balign%2A%7D)
 
-for a density field of N. This method is equivalent to the linear-exact gradient (Price 2004) (Rosswog 2015).
+. This method is equivalent to the linear-exact gradient (Price 2004; Rosswog 2015).
 However, this method does not conserve momentum because the equation of motion is not antisymmetric with respect to the exchange of 
 ![i,\,j](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+i%2C%5C%2Cj)
-. In order to be antisymmetric, the equation of motion
+. In order to be antisymmetric, the equation of motion must be of the form
 
 ![\begin{align*}
 &\frac{\partial f_i}{\partial r} = \sum_j f_j G_{ij}\\
 &(G_{ij} = -G_{ji})
 \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0A%26%5Cfrac%7B%5Cpartial+f_i%7D%7B%5Cpartial+r%7D+%3D+%5Csum_j+f_j+G_%7Bij%7D%5C%5C%0A%26%28G_%7Bij%7D+%3D+-G_%7Bji%7D%29%0A%5Cend%7Balign%2A%7D)
 
-must be of the form In the Integral Approach, we assume
+. In the Integral Approach, we assume
 
 ![\sum_j dV_j \left(\mathbf{r}_j - \mathbf{r}_i \right) W\left(\left|\mathbf{r}_j - \mathbf{r}_i \right|, h \right) = 0
 ](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Csum_j+dV_j+%5Cleft%28%5Cmathbf%7Br%7D_j+-+%5Cmathbf%7Br%7D_i+%5Cright%29+W%5Cleft%28%5Cleft%7C%5Cmathbf%7Br%7D_j+-+%5Cmathbf%7Br%7D_i+%5Cright%7C%2C+h+%5Cright%29+%3D+0%0A%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%286%29)
@@ -92,7 +91,7 @@ must be of the form In the Integral Approach, we assume
 ![I(\mathbf{r}) \sim \sum_j dV_j f(\mathbf{r}_j) \left(\mathbf{r}_j - \mathbf{r}_i \right) W\left(\left|\mathbf{r}_j - \mathbf{r}_i \right|, h \right)
 \cdot\cdot\cdot\cdot\cdot (7)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+I%28%5Cmathbf%7Br%7D%29+%5Csim+%5Csum_j+dV_j+f%28%5Cmathbf%7Br%7D_j%29+%5Cleft%28%5Cmathbf%7Br%7D_j+-+%5Cmathbf%7Br%7D_i+%5Cright%29+W%5Cleft%28%5Cleft%7C%5Cmathbf%7Br%7D_j+-+%5Cmathbf%7Br%7D_i+%5Cright%7C%2C+h+%5Cright%29%0A%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%287%29)
 
-. As a result, the derivative (5) is
+. As a result, the derivative (5) becomes
 
 ![\frac{\partial f(r_i)}{\partial r} = 
 \frac{\sum_j dV_j f(r_j) (r_j - r_i ) W\left(\left|r_j - r_i \right|, h \right)}{\sum_j  dV_j (r_j - r_i )^2 W\left(\left|r_j - r_i \right|, h \right)}
@@ -102,7 +101,7 @@ must be of the form In the Integral Approach, we assume
 
 ![\nabla_i f(r_i) = \sum_j f(r_j) dV_j \nabla_i W(| r_i - r_j|, h)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cnabla_i+f%28r_i%29+%3D+%5Csum_j+f%28r_j%29+dV_j+%5Cnabla_i+W%28%7C+r_i+-+r_j%7C%2C+h%29%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%289%29)
 
-, the spatial derivative of the kernel function in the Integral Approach.
+, the spatial derivative of the kernel function in the Integral Approach
 
 ![\nabla_i W\left(\left| r_i - r_j \right|, h\right) = \frac{(r_j - r_i ) W\left(\left|r_j - r_i \right|, h \right)}{\sum_j  dV_j (r_j - r_i )^2 W\left(\left|r_j - r_i \right|, h \right)}](https://render.githubusercontent.com/render/math?math=%5CLarge+%5Cdisplaystyle+%5Cnabla_i+W%5Cleft%28%5Cleft%7C+r_i+-+r_j+%5Cright%7C%2C+h%5Cright%29+%3D+%5Cfrac%7B%28r_j+-+r_i+%29+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%7B%5Csum_j++dV_j+%28r_j+-+r_i+%29%5E2+W%5Cleft%28%5Cleft%7Cr_j+-+r_i+%5Cright%7C%2C+h+%5Cright%29%7D%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%2810%29)
 
@@ -133,7 +132,6 @@ x_3^' - x_3
 W\left(\left| \mathbf{r}^' - \mathbf{r} \right|, h \right) d{r^'}^3](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cleft%5B+%5Cbegin%7Barray%7D%7Bc%7D%0AI_1+%28%5Cmathbf%7Br%7D%29%5C%5C%0AI_2+%28%5Cmathbf%7Br%7D%29%5C%5C%0AI_3+%28%5Cmathbf%7Br%7D%29%0A%5Cend%7Barray%7D+%5Cright%5D+%3D+%5Cint+%5Cleft%28+%5Cleft%5B+%5Cbegin%7Barray%7D%7Bc%7D%0A%5Cpartial+f%28%5Cmathbf%7Br%7D%29%2F%5Cpartial+x_1%5C%5C%0A%5Cpartial+f%28%5Cmathbf%7Br%7D%29%2F%5Cpartial+x_2%5C%5C%0A%5Cpartial+f%28%5Cmathbf%7Br%7D%29%2F%5Cpartial+x_3%0A%5Cend%7Barray%7D+%5Cright%5D+%5Ccdot%0A%5Cleft%5B+%5Cbegin%7Barray%7D%7Bc%7D%0Ax_1%5E%27+-+x_1%5C%5C%0Ax_2%5E%27+-+x_2%5C%5C%0Ax_3%5E%27+-+x_3%0A%5Cend%7Barray%7D+%5Cright%5D+%5Cright%29%0A%5Cleft%5B+%5Cbegin%7Barray%7D%7Bc%7D%0Ax_1%5E%27+-+x_1%5C%5C%0Ax_2%5E%27+-+x_2%5C%5C%0Ax_3%5E%27+-+x_3%0A%5Cend%7Barray%7D+%5Cright%5D%0AW%5Cleft%28%5Cleft%7C+%5Cmathbf%7Br%7D%5E%27+-+%5Cmathbf%7Br%7D+%5Cright%7C%2C+h+%5Cright%29+d%7Br%5E%27%7D%5E3%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%2811%29)
 
 , where 
-
 ![\mathbf{r} = x_1 \mathbf{i} + x_2 \mathbf{j} + x_3 \mathbf{k}](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cmathbf%7Br%7D+%3D+x_1+%5Cmathbf%7Bi%7D+%2B+x_2+%5Cmathbf%7Bj%7D+%2B+x_3+%5Cmathbf%7Bk%7D)
 and
 ![I(\mathbf{r}) = I_1 (\mathbf{r})\mathbf{i} + I_2 (\mathbf{r})\mathbf{j} + I_3 (\mathbf{r})\mathbf{k}](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+I%28%5Cmathbf%7Br%7D%29+%3D+I_1+%28%5Cmathbf%7Br%7D%29%5Cmathbf%7Bi%7D+%2B+I_2+%28%5Cmathbf%7Br%7D%29%5Cmathbf%7Bj%7D+%2B+I_3+%28%5Cmathbf%7Br%7D%29%5Cmathbf%7Bk%7D)
@@ -165,7 +163,7 @@ and expressing it as a kernel sum, we get
 
 ![\tau_{ij} = \sum_b dV_b (x_{i,b}  - x_{i,a})(x_{j,b} - x_{j,a}) W\left(\left| \mathbf{r}_b - \mathbf{r}_a\right|, h\right)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Ctau_%7Bij%7D+%3D+%5Csum_b+dV_b+%28x_%7Bi%2Cb%7D++-+x_%7Bi%2Ca%7D%29%28x_%7Bj%2Cb%7D+-+x_%7Bj%2Ca%7D%29+W%5Cleft%28%5Cleft%7C+%5Cmathbf%7Br%7D_b+-+%5Cmathbf%7Br%7D_a%5Cright%7C%2C+h%5Cright%29%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%2814%29)
 
-. The inverse of the first term on the right-hand side of equation (12) is
+. The inverse matrix in the first term on the right-hand side of equation (12) is
 
 ![C = \frac{1}{\tau_{11}\tau_{22}\tau_{33} - \tau_{11}\tau_{23}\tau_{32} + \tau_{12}\tau_{21}\tau_{33} -\tau_{12}\tau_{23}\tau_{31} + \tau_{13}\tau_{21}\tau_{32} - \tau_{13}\tau_{22}\tau_{31}}
 \left[ \begin{array}{ccc}
@@ -190,11 +188,11 @@ The derivative of the function
 
 ![\frac{\partial f(\mathbf{r}_a)}{\partial x_i} = \sum_{l = 1}^3 C^{il}I_l(\mathbf{r}_a)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cfrac%7B%5Cpartial+f%28%5Cmathbf%7Br%7D_a%29%7D%7B%5Cpartial+x_i%7D+%3D+%5Csum_%7Bl+%3D+1%7D%5E3+C%5E%7Bil%7DI_l%28%5Cmathbf%7Br%7D_a%29%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%2817%29)
 
-and by substituting Eq. (16) into it and comparing it with the derivative of the usual SPH, the derivative of the kernel function is
+Substituting Eq. (16) into Eq. (17) and comparing it with the derivative of the usual SPH, the derivative of the kernel function becomes
 
 ![\frac{\partial W\left(\left|\mathbf{r}_b - \mathbf{r}_a\right|, h\right)}{\partial x_i} = \sum_{l = 1}^3 C^{il} (x_{l,b} - x_{l,a}) W\left(\left|\mathbf{r}_b - \mathbf{r}_a\right|, h\right)](https://render.githubusercontent.com/render/math?math=%5CLarge+%5Cdisplaystyle+%5Cfrac%7B%5Cpartial+W%5Cleft%28%5Cleft%7C%5Cmathbf%7Br%7D_b+-+%5Cmathbf%7Br%7D_a%5Cright%7C%2C+h%5Cright%29%7D%7B%5Cpartial+x_i%7D+%3D+%5Csum_%7Bl+%3D+1%7D%5E3+C%5E%7Bil%7D+%28x_%7Bl%2Cb%7D+-+x_%7Bl%2Ca%7D%29+W%5Cleft%28%5Cleft%7C%5Cmathbf%7Br%7D_b+-+%5Cmathbf%7Br%7D_a%5Cright%7C%2C+h%5Cright%29%5Ccdot%5Ccdot%5Ccdot%5Ccdot%5Ccdot+%2818%29)
 
-is the derivative of the kernel function.
+.
 
 ## References
 - García-Senz, D., Cabezón, R. M., and Escartín, J. A., "Improving smoothed particle hydrodynamics with an integral approach to calculating gradients", <i>Astronomy and Astrophysics</i>, vol. 538, 2012. doi:10.1051/0004-6361/201117939.
