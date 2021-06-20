@@ -37,7 +37,9 @@ In the 1D code, 1D_SPH, the smoothing length is
 
 ![h = \eta \left(\frac{m}{\rho}\right)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+h+%3D+%5Ceta+%5Cleft%28%5Cfrac%7Bm%7D%7B%5Crho%7D%5Cright%29)
 
-. This is obtained by an iterative method. Here, eta is a parameter, and the standard value is 
+. This is obtained by an iterative method. Here, 
+![\eta](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Ceta)
+ is a parameter, and the standard value is 
 ![\eta = 2.4](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Ceta+%3D+2.4)
 .
 
