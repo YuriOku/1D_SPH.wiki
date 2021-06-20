@@ -35,7 +35,7 @@ For example, pressure can be obtained from the equation of state, which in 1D_SP
 
 ## ![Z = mu,\,y = P/(\gamma - 1)](https://render.githubusercontent.com/render/math?math=%5Ctextstyle+Z+%3D+mu%2C%5C%2Cy+%3D+P%2F%28%5Cgamma+-+1%29) 
 
-In the standard SPH method, other physical quantities are calculated based on the density obtained as the kernel sum. Kernel summation leads to a field distortion, which makes it impossible to treat discontinuously varying densities such as contact discontinuities with high accuracy (Agertz et al. 2007). To solve this problem, Saitoh & Makino (2013) proposed a method to formulate the SPH method using pressure as the basic quantity. This method is called density-independent SPH (DISPH). The basic quantity, pressure, can be obtained as 
+In the standard SPH method, other physical quantities are calculated based on the density obtained as the kernel sum. Kernel summation leads to a field distortion, making it impossible to treat discontinuously varying densities such as contact discontinuities with high accuracy (Agertz et al., 2007). Saitoh & Makino (2013) proposed a method to formulate the SPH method using pressure as the basic quantity to solve this problem. This method is called density-independent SPH (DISPH). The basic quantity, pressure, can be obtained as 
 
 ![P_i= (\gamma - 1)\sum_j m_j u_j W(r_{ij}, h)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_i%3D+%28%5Cgamma+-+1%29%5Csum_j+m_j+u_j+W%28r_%7Bij%7D%2C+h%29)
 
